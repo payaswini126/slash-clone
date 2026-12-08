@@ -1,0 +1,6 @@
+# robots.txt for https://slash-clone-nine.vercel.app/
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://slash-clone-nine.vercel.app/sitemap.xml

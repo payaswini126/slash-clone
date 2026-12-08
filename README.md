@@ -70,7 +70,7 @@ No environment variables are required. Optional: `OBLIQUE_DB` (SQLite path, defa
 All requests carry an `x-workspace-id` header (a random id kept in the browser).
 
 ## Live demo
-https://slash-clone.vercel.app (to be imported on Vercel)
+**https://slash-clone-nine.vercel.app**
 
 Vercel import settings: Root Directory `./`, Framework Preset `Other` (`vercel.json` sets everything), no build, output or install overrides, no environment variables.
 
